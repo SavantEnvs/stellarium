@@ -1,0 +1,9 @@
+project: savantenvs/stellarium
+target: satellites
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/satellites/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_satellites
+    libfuzzer: true
+    timeout: 5

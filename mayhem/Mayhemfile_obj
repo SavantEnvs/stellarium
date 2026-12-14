@@ -1,0 +1,9 @@
+project: savantenvs/stellarium
+target: obj
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/obj/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_obj
+    libfuzzer: true
+    timeout: 5

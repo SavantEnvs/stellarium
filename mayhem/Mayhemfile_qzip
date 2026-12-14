@@ -1,0 +1,9 @@
+project: savantenvs/stellarium
+target: qzip
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/qzip/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_qzip
+    libfuzzer: true
+    timeout: 5
